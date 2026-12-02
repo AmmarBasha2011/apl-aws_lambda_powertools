@@ -1,0 +1,20 @@
+{
+  "name": "aws_lambda_powertools",
+  "package": "aws-lambda-powertools",
+  "version": "1.0.0",
+  "title": "مكتبة aws_lambda_powertools — أدوات AWS لامبدا للغة APL",
+  "description": "أدوات AWS لامبدا. كلمات عربية للغة APL تلف حزمة aws_lambda_powertools.",
+  "entry": "aws_lambda_powertools_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aws-lambda-powertools"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aws_lambda_powertools"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aws_lambda_powertools"
+}
