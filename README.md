@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة aws_lambda_powertools للغة APL
 
 أدوات AWS لامبدا. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aws_lambda_powertools`.
